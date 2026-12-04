@@ -23,4 +23,5 @@ configurations:
       - org.prismlauncher.PrismLauncher
       - com.vysp3r.ProtonPlus
       - com.usebottles.bottles
+      - com.heroicgameslauncher.hgl
   - scope: user # Also add Flathub user repo, but no user packages
