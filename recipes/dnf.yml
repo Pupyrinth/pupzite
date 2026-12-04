@@ -17,7 +17,6 @@ repos:
     - https://packages.microsoft.com/keys/microsoft.asc
 install:
   packages:
-    - bottles
     - btop
     - fastfetch
     - firefox

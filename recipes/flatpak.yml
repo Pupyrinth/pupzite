@@ -22,4 +22,5 @@ configurations:
       - org.localsend.localsend_app
       - org.prismlauncher.PrismLauncher
       - com.vysp3r.ProtonPlus
+      - com.usebottles.bottles
   - scope: user # Also add Flathub user repo, but no user packages
