@@ -33,6 +33,7 @@ install:
     - java-latest-openjdk
     - libreoffice
     - mpv
+    - noctalia
     - nodejs
     - pipx
     - python3
@@ -48,15 +49,6 @@ install:
     - code
     - mullvad-vpn
     # - fluxer
-    # TERRA
-    # - terra-release
-    # - terra-release-extras
-    # - terra-gpg-keys
-    # - blockbench
-    # - lact
-    # - localsend-bin
-    # - prismlauncher
-    # - protonplus
     #  ALXHR0
     - hourglass
     # COPR
