@@ -7,4 +7,5 @@ set -oue pipefail
 
 dnf5 install -y \
     --repo terra \
-    mangowm
+    mangowm \
+    codium
